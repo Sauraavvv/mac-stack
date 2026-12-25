@@ -1,0 +1,4 @@
+:HL["/mac-stack/_next/static/chunks/3tk_ie74ed3a8.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"JAqfMv0rlRtnTcJEbkeVC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
